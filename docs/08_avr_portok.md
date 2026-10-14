@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 5. Gyakorlat - AVR Portok és GPIO
+parent: Járműfedélzeti Rendszerek I.
 nav_order: 8
 ---
 

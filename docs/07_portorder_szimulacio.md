@@ -1,6 +1,7 @@
 ---
 layout: default
-title: I/O portok szimuláció
+title: Szimuláció - I/O portok
+parent: Járműfedélzeti Rendszerek I.
 nav_order: 7
 ---
 

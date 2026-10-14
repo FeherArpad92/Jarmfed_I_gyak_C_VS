@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 3. Gyakorlat - Pointerek
-nav_order: 4
+parent: Járműfedélzeti Rendszerek I.
+nav_order: 3
 ---
 
 # 3. Gyakorlat: Pointerek

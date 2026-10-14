@@ -1,13 +1,14 @@
 ---
 layout: default
 title: 2. Gyakorlat - Függvények
-nav_order: 3
+parent: Járműfedélzeti Rendszerek I.
+nav_order: 2
 ---
 
 # 2. Gyakorlat: Függvények
 {: .no_toc }
 
-A mai gyakorlat célja a C programozási nyelv függvényeinek megismerése és használatuk gyakorlása. A feladatok során különböző típusú, paraméterezésű és visszatérési értékű függvényeket kell elkészíteni. A teljes megoldás letölthető innen: [main.c]({{ site.github.repository_url }}/blob/main/2_fuggvenyek/main.c)
+A mai gyakorlat célja a C programozási nyelv függvényeinek megismerése és használatuk gyakorlása. A feladatok során különböző típusú, paraméterezésű és visszatérési értékű függvényeket kell elkészíteni. A teljes megoldás letölthető innen: [main.c]({{ site.github.repository_url }}/blob/hetfo_2026/hetfoi_gyak/gyak_2/main.c)
 
 ## Tartalomjegyzék
 {: .no_toc .text-delta }

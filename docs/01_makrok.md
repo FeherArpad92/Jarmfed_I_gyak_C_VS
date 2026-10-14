@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 1. Gyakorlat - Makrók
-nav_order: 2
+parent: Járműfedélzeti Rendszerek I.
+nav_order: 1
 ---
 
 # 1. Gyakorlat: Preprocessor és Makrók

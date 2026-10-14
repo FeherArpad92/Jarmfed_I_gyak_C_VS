@@ -4,15 +4,15 @@ title: Kezdőlap
 nav_order: 1
 ---
 
-# Járműfedélzeti Rendszerek I. - Gyakorlat
+# Járműfedélzeti Rendszerek I. és II. - Gyakorlat
 
-Üdvözöllek a tárgy gyakorlati segédanyagait tartalmazó oldalon. Itt találod a heti gyakorlatok kódjait, magyarázatait és a kapcsolódó feladatokat.
+Üdvözöllek a tárgyak gyakorlati segédanyagait tartalmazó oldalon. Itt találod a heti gyakorlatok kódjait, magyarázatait és a kapcsolódó feladatokat.
 
-A bal oldali menüben választhatod ki az aktuális hetet. A kódok közvetlenül a GitHub repozitóriumból származnak, de itt kiegészítő magyarázatokkal látjuk el őket a mélyebb megértés érdekében.
+A bal oldali menüben a két tárgy külön menüpontban található, azon belül választhatod ki az aktuális gyakorlatot. A kódok közvetlenül a GitHub repozitóriumból származnak, de itt kiegészítő magyarázatokkal látjuk el őket a mélyebb megértés érdekében.
 
-## Aktuális, 2026/27-es anyagok
+- [Járműfedélzeti Rendszerek I.]({{ '/fdr1' | relative_url }}) - C nyelvi alapok és bevezetés a mikrokontrollerekbe
+- [Járműfedélzeti Rendszerek II.]({{ '/fdr2' | relative_url }}) - mikrokontrolleres gyakorlatok (AT90CAN128)
 
-- [1. gyakorlat - Megszakítások, Timer0 és ciklikus feladatok](11_2026_timer0_megszakitasok.html)
-- [2. gyakorlat - Polling, külső megszakítás és ADC](12_2026_adc.html)
-
-A korábbi félév anyagai továbbra is elérhetők a bal oldali menüből.
+Külön interaktív demo oldalak:
+- [Port0 LED/DIP szimuláció]({{ '/05_port0_led_dip_szimulacio' | relative_url }})
+- [ATmega gomb áram szimuláció]({{ '/06_atmega_button_szimulacio' | relative_url }})

@@ -1,4 +1,4 @@
-title: Járműfedélzeti Rendszerek I.
+title: Járműfedélzeti Rendszerek I. és II.
 description: Gyakorlati segédanyagok
 remote_theme: pmarsceill/just-the-docs
 
@@ -9,6 +9,7 @@ heading_anchors: true
 
 keep_files:
   - 1_makrok
+  - 2_fuggvenyek
 
 color_scheme: bme
 

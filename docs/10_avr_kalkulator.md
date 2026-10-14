@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 7. Gyakorlat - AVR Kalkulátor
+parent: Járműfedélzeti Rendszerek I.
 nav_order: 10
 ---
 

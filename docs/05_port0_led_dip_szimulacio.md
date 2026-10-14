@@ -1,6 +1,7 @@
 ---
 layout: default
-title: Port0 LED/DIP szimuláció
+title: Szimuláció - Port0 LED/DIP
+parent: Járműfedélzeti Rendszerek I.
 nav_order: 5
 ---
 

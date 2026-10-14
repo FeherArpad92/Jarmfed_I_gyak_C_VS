@@ -1,7 +1,8 @@
 ---
 layout: default
 title: 4. Gyakorlat - C szabványos könyvtárak
-nav_order: 5
+parent: Járműfedélzeti Rendszerek I.
+nav_order: 4
 ---
 
 # 4. Gyakorlat: C szabványos könyvtárak

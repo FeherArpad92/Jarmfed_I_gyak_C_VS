@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 6. Gyakorlat - AVR Timer és feladatütemező
+parent: Járműfedélzeti Rendszerek I.
 nav_order: 9
 ---
 

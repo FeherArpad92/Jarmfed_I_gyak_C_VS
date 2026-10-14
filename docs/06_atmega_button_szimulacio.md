@@ -1,6 +1,7 @@
 ---
 layout: default
-title: ATmega gomb áram szimuláció
+title: Szimuláció - ATmega gomb áram
+parent: Járműfedélzeti Rendszerek I.
 nav_order: 6
 ---
 
