@@ -117,6 +117,5 @@ Sikeres vételnél az ISR beállítja a `can_msg_received` jelzőt, és átbille
 4. Nyisd meg az eredeti [projekt-DBC](https://github.com/FeherArpad92/Jarmfed_II_gyak_C_MS/blob/9f49e72795c9bdf02927dc3f540da804a99d7324/jarmfed_projektfeladatok_v1.dbc) helyi másolatát a **CANdb++ Editorban**. Az órán a meglévő üzenetek mellé vedd fel az ADC üzenetét és jelét. A Trace-ből olvasd ki az ID-t és a DLC-t, a C-kódból állapítsd meg a bájtsorrendet és a jel helyét. A `0x011` ID a projektben már a DLC 5 hosszúságú `vehicle_control` üzenethez tartozik.
 5. Rendeld a szerkesztett helyi DBC-t a mért csatornához. Add hozzá a felvett ADC-jelet a **Data** vagy **Graphics** ablakhoz. Az `AB 02` adatmezőből a nyers szám `0xAB + 256 × 0x02 = 683`.
 
-[Vector: CANdb++ Editor, üzenet és jel felvétele](https://support.vector.com/sys_attachment.do?sys_id=b1d992aa1bcca094d2cd97de1d4bcb4b#page=3) · [Vector: CANalyzer beállítása és Trace](https://www.vector.com/dam/jcr%3Aca5c0db1-1239-4063-bce1-456fe9b053c4/CANalyzer_ForBeginners_A4.2026-09-09-06-08-42.pdf#page=20)
 
 **Adatlap:** Atmel, *AT90CAN32/64/128*, 7679H–CAN–08/08, 19. fejezet. Az üzenetobjektumok és a szűrő a 19.5. szakaszban, a regiszterek a 19.10–19.11. szakaszban, az 500 kbit/s-os példa a 19-2. táblázatban (268. oldal) található.
